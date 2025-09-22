@@ -1,0 +1,6 @@
+  const handleSubmit = () => {
+    if (!formData.user || !formData.driver || !formData.vehicle || !formData.pickupLocation || 
+        !formData.dropLocation || !formData.date || !formData.time || !formData.price) {
+      alert('Please fill in all required fields');
+      return;
+    }

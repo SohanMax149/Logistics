@@ -1,0 +1,44 @@
+logiapp-backend/
+¦-- src/
+¦   +-- config/
+¦   ¦   +-- db.js                  # MongoDB connection
+¦   ¦   +-- jwt.js                 # JWT utils
+¦   ¦
+¦   +-- controllers/               # Handles requests
+¦   ¦   +-- authController.js      # Login, Signup, Logout
+¦   ¦   +-- bookingController.js   # Booking, estimates
+¦   ¦   +-- driverController.js    # Driver management
+¦   ¦   +-- vehicleController.js   # Vehicle management
+¦   ¦   +-- trackingController.js  # Real-time tracking
+¦   ¦
+¦   +-- middleware/
+¦   ¦   +-- authMiddleware.js      # Protect routes with JWT
+¦   ¦   +-- errorMiddleware.js     # Global error handler
+¦   ¦
+¦   +-- models/                    # MongoDB Models
+¦   ¦   +-- User.js
+¦   ¦   +-- Driver.js
+¦   ¦   +-- Vehicle.js
+¦   ¦   +-- Booking.js
+¦   ¦
+¦   +-- routes/                    # API Routes
+¦   ¦   +-- authRoutes.js
+¦   ¦   +-- bookingRoutes.js
+¦   ¦   +-- driverRoutes.js
+¦   ¦   +-- vehicleRoutes.js
+¦   ¦   +-- trackingRoutes.js
+¦   ¦
+¦   +-- services/                  # Business logic (optional layer)
+¦   ¦   +-- bookingService.js
+¦   ¦   +-- driverService.js
+¦   ¦   +-- vehicleService.js
+¦   ¦   +-- trackingService.js
+¦   ¦
+¦   +-- utils/
+¦   ¦   +-- priceCalculator.js     # Estimate price logic
+¦   ¦
+¦   +-- app.js                     # Express app config
+¦   +-- server.js                  # Server entry point
+¦
++-- .env                           # Environment variables (DB_URI, JWT_SECRET, etc.)
++-- package.json
