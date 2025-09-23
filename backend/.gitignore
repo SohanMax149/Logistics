@@ -48,4 +48,4 @@ package.json
 package-lock.json
 
 # Database config
-db.js
+/db.js
