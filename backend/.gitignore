@@ -46,3 +46,6 @@ coverage/
 # Node package files
 package.json
 package-lock.json
+
+# Database config
+db.js
