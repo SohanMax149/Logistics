@@ -43,4 +43,6 @@ coverage/
 # Misc
 *.tgz
 
-.env
+# Node package files
+package.json
+package-lock.json
