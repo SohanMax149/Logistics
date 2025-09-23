@@ -60,7 +60,7 @@ const Navbar = () => {
                         </NavLink>
 
                         {/* Dropdown Menu */}
-                        <div className="relative" onMouseEnter={() => setIsDropdownOpen(true)} onMouseLeave={(e) => {setTimeout(() => setIsDropdownOpen(false), 500); }}>
+                        <div className="relative" onMouseEnter={() => setIsDropdownOpen(true)} onMouseLeave={() => {setTimeout(() => setIsDropdownOpen(false), 500); }}>
                             <button className={`${navbarStyles.navItem} ${navbarStyles.inactiveNavItem}`}>
                                 Environment <span className="text-xs">▼</span>
                             </button>
